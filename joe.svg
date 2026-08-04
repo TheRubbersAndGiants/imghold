@@ -1,0 +1,52 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="none" x="0px" y="0px" width="2160px" height="850px" viewBox="0 0 2160 850">
+<defs>
+<radialGradient id="Gradient_1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="558.7875" fx="0" fy="0" gradientTransform="matrix( 1, 0, 0, 0.8999843410956759, 110.05,498.05) " spreadMethod="pad">
+<stop  offset="0%" stop-color="#C8C8C8"/>
+
+<stop  offset="100%" stop-color="#FFFFFF"/>
+</radialGradient>
+
+<radialGradient id="Gradient_2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="721.5" fx="0" fy="0" gradientTransform="matrix( 1.0000000000000002, 0, 0, 0.5492550242550244, 110,500) " spreadMethod="pad">
+<stop  offset="0%" stop-color="#006600"/>
+
+<stop  offset="100%" stop-color="#009900"/>
+</radialGradient>
+</defs>
+
+<g id="Layer_2">
+<g>
+<g>
+<g>
+<path fill="url(#Gradient_1)" stroke="none" d="
+M 210 0
+L 10 0 10 500 210 500 210 0 Z"/>
+</g>
+</g>
+
+<g>
+<path stroke="#999999" stroke-width="10" stroke-linejoin="round" stroke-linecap="butt" fill="none" d="
+M 10 0
+L 210 0 210 500 10 500 10 0 Z"/>
+</g>
+</g>
+</g>
+
+<g id="Layer_1">
+<g>
+<g>
+<g>
+<path fill="url(#Gradient_2)" stroke="none" d="
+M 220 100.05
+L 2.6 100 0 500 220 500 220 100.05 Z"/>
+</g>
+</g>
+
+<g>
+<path stroke="#008221" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" fill="none" d="
+M 220 100.05
+L 220 500 0 500 2.6 100 220 100.05 Z"/>
+</g>
+</g>
+</g>
+</svg>
